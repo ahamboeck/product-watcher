@@ -1,0 +1,18 @@
+[workspace]
+authors = ["Alexander Hamböck <a.hamboeck@gmail.com>"]
+channels = ["conda-forge"]
+name = "availability-checker-probe"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+check = "node check_availability.js"
+check-once = "node check_availability.js --once"
+serve = "node server.js"
+probe-markets = "node probe_market_traffic.js"
+
+[dependencies]
+requests = ">=2.34.2,<3"
+beautifulsoup4 = ">=4.15.0,<5"
+lxml = ">=6.1.1,<7"
+playwright = ">=1.61.0,<2"
